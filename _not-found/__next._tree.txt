@@ -1,4 +1,4 @@
-:HL["/lotdrop-lite/_next/static/chunks/14yv3m9qjcy2b.css","style"]
+:HL["/lotdrop-lite/_next/static/chunks/26tnq__xw7o7_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qACWzES0VtY7gVWQz4Xfa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BFf5vRMB6UP0bJTC-AqCe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
